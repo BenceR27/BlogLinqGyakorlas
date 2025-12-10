@@ -7,6 +7,88 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        
+        <Label Content="Felhasználókezelés" 
+               HorizontalAlignment="Center" 
+               Margin="0,26,0,0" 
+               VerticalAlignment="Top"
+               FontSize="19"
+               FontWeight="Bold"/>
+        <Label Content="Regisztráció" 
+               HorizontalAlignment="Left" 
+               Margin="338,93,0,0" 
+               VerticalAlignment="Top"
+               FontSize="18"
+               FontWeight="Black"/>
+        <TextBox HorizontalAlignment="Left"
+                 x:Name="userNameText"
+                 Margin="318,168,0,0" 
+                 TextWrapping="Wrap" 
+                 BorderBrush="Blue"
+                 Text="" 
+                 VerticalAlignment="Top" 
+                 Width="154" Height="25"
+                 FontSize="14"
+                 VerticalContentAlignment="Center"/>
+        <Label Content="Felhasználónév" 
+            HorizontalAlignment="Left" 
+            Margin="318,138,0,0" 
+            VerticalAlignment="Top"
+            FontSize="15"
+            FontWeight="Bold"
+            VerticalContentAlignment="Center"/>
+        <Label Content="Jelszó" 
+            HorizontalAlignment="Left" 
+            Margin="319,259,0,0" 
+            VerticalAlignment="Top"
+            FontSize="15"
+            FontWeight="Bold"
+            VerticalContentAlignment="Center"/>
+        <PasswordBox HorizontalAlignment="Left" 
+                     x:Name="passwordBox"
+                     Margin="318,294,0,0" 
+                     VerticalAlignment="Top" 
+                     Width="154"
+                     BorderBrush="Blue"
+                     Height="24"/>
+
+        <Button Content="Regisztráció" 
+                HorizontalAlignment="Left" 
+                Margin="340,378,0,0" 
+                VerticalAlignment="Top" Height="35" Width="112"
+                FontSize="15"
+                x:Name="RegButton" 
+                Click="RegButton_Click"
+                />
+        <TextBox HorizontalAlignment="Left"
+            x:Name="emailText"
+            Margin="318,228,0,0" 
+            TextWrapping="Wrap" 
+            BorderBrush="Blue"
+            Text="" 
+            VerticalAlignment="Top" 
+            Width="154" Height="25"
+            FontSize="14"
+            VerticalContentAlignment="Center"/>
+        <Label Content="Email" 
+            HorizontalAlignment="Left" 
+            Margin="318,198,0,0" 
+            VerticalAlignment="Top"
+            FontSize="15"
+            FontWeight="Bold"
+            VerticalContentAlignment="Center"/>
+        <Label Content="Jelszó újra" 
+            HorizontalAlignment="Left" 
+            Margin="320,314,0,0" 
+            VerticalAlignment="Top"
+            FontSize="15"
+            FontWeight="Bold"
+            VerticalContentAlignment="Center"/>
+        <PasswordBox HorizontalAlignment="Left" 
+            x:Name="passwordBox2"
+            Margin="319,349,0,0" 
+            VerticalAlignment="Top" 
+            Width="154"
+            BorderBrush="Blue"
+            Height="24"/>
     </Grid>
 </Window>

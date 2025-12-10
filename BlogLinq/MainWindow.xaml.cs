@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BlogLinq.models;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -24,5 +25,22 @@ namespace BlogLinq
         {
             InitializeComponent();
         }
+
+        private void RegButton_Click(object sender, RoutedEventArgs e)
+        {
+            var blogger = new Blogger
+            {
+                name = userNameText.Text,
+                pass = passwordBox.Password,
+                email = emailText.Text
+            };
+
+            using (var context = new BlogDbContext())
+            {
+                context.blogger.Add(blogger);
+                context.SaveChanges();
+            }
+        }
+
     }
 }

@@ -19,5 +19,12 @@ namespace BlogLinq.models
 
         }
 
+        public DbSet<Blogger> blogger { get; set; }
+
+        protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        {
+            optionsBuilder.UseMySql("server=localhost;database=blog;user=root;password=");
+        }
+
     }
 }
